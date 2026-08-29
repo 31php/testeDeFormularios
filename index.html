@@ -7,6 +7,89 @@
     <link rel="stylesheet" href="estilo/style.css">
 </head>
 <body>
-    
+    <header>
+        <h1>Formulário</h1>
+        <p>Preencha o formulário abixo</p>
+    </header>
+    <main>
+        <form action="" method="post" autocomplete="on" id="meuFormulario">
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                <p>
+                    <label for="meuNome">Nome completo</label>
+                    <input type="text" name="" id="meuNome" placeholder="maria da silva" autocomplete="">
+                </p>
+                 <p>
+                    <label for="meuEndereco">Endereço</label>
+                    <input type="text" name="" id="meuEndereco">
+                </p>                
+                 <p>
+                    <label for="minhaCidade">Cidade</label>
+                    <input type="text" name="" id="minhaCidade">
+                </p>
+                 <p>
+                    <label for="meuEstado">Estado</label>
+                    <select name="" id="">
+
+                        <option value="" selected>---Escolha---</option>
+                        <optgroup label="Região Sudeste">                            
+                            <option value="ES">Espírito santo</option>
+                            <option value="MG">Minas Gerais</option>
+                            <option value="SP">São Paulo</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                        </optgroup>
+                    </select>
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Dados Profissionais</legend>
+                    <p>
+                        Natureza do cargo pretendido
+                    </p>
+                 
+                        <label for="">Gerência</label>
+                        <input type="radio" name="cargo" id="">
+                    
+                        <label for="">Financeiro</label>
+                        <input type="radio" name="cargo" id="">
+                    
+                        <label for="">Recepção</label>
+                        <input type="radio" name="cargo" id="">
+                    
+                        <label for="adm">Administrativo</label>
+                        <input type="radio" name="cargo" id="adm">
+                    
+                        <label for="">Jurídico</label>
+                        <input type="radio" name="cargo" id="">
+
+                        <label for="">Tecnologia</label>
+                        <input type="radio" name="cargo" id="">                    
+                    <p>Área de Interesse</p>
+
+                        <input type="checkbox" name="" id="comp">
+                        <label for="comp">computação</label>
+
+                        <input type="checkbox" name="" id="bio">
+                        <label for="bio">Biologia</label>
+
+                        <input type="checkbox" name="" id="amb">
+                        <label for="amb">Meio Ambiente</label>
+
+                        <input type="checkbox" name="" id="eng">
+                        <label for="eng">Engenharia</label>
+
+                        <input type="checkbox" name="" id="his">
+                        <label for="his">História</label>
+
+                        <p>No espaço abaixo, ponha o seu currículo.</p>
+                        <p>
+                            <label for="msg"></label><br>
+                            <textarea name="msg" id="mag" cols="30" rows="10"></textarea>
+                        </p>
+            </fieldset>
+            <button>Enviar</button>
+            <input type="reset" value="Limpar">
+        </form>
+    </main>
 </body>
 </html>
